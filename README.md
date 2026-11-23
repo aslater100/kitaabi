@@ -12,7 +12,7 @@ The public support page, privacy policy and terms for **Kitaabi** ("Kitaabi: Ara
 
 ## What belongs here
 
-Only public pages for the Arabic app. They're copied from `site/` in the private app repo `aslater100/kitaabi-app`, which is the source. The Spanish app, Kitaabi Español, has its own site in [`aslater100/kitaabi-espanol-support`](https://github.com/aslater100/kitaabi-espanol-support).
+Only public pages for the Arabic app. These files are the live copy; edit them here. (`site/` in the private app repo `aslater100/kitaabi-app` is a redesign that isn't published yet.) The Spanish app, Kitaabi Español, has its own site in [`aslater100/kitaabi-espanol-support`](https://github.com/aslater100/kitaabi-espanol-support).
 
 ## What doesn't belong here
 
@@ -21,4 +21,4 @@ Only public pages for the Arabic app. They're copied from `site/` in the private
 
 ## Updating
 
-Edit the file in `kitaabi-app/site/`, copy it here, push to `main`, then reload the page after about a minute.
+Edit the file here, push to `main`, then reload the page after about a minute.
