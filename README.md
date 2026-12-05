@@ -4,15 +4,16 @@ The public support page, privacy policy and terms for **Kitaabi** ("Kitaabi: Ara
 
 | File | Page |
 |---|---|
-| `index.html` | Support page |
+| `index.html` | Landing and support page (features, support, common questions) |
+| `home.css`, `img/` | The landing page's styles, icon and screenshots |
 | `privacy.html` | Privacy policy |
 | `terms.html` | Terms of use |
-| `style.css` | Styles |
+| `style.css` | Styles for the privacy and terms pages |
 | `es/privacy.html` | Redirect only. The Spanish privacy policy moved to https://es.kitaabi.co/privacy.html. Keep this file so the old link still works. |
 
 ## What belongs here
 
-Only public pages for the Arabic app. These files are the live copy; edit them here. (`site/` in the private app repo `aslater100/kitaabi-app` is a redesign that isn't published yet.) The Spanish app, Kitaabi Español, has its own site in [`aslater100/kitaabi-espanol-support`](https://github.com/aslater100/kitaabi-espanol-support).
+Only public pages for the Arabic app. These files are the live copy. The landing page (`index.html`, `home.css`, `img/`) is built in `site/` in the private app repo `aslater100/kitaabi-app` and copied here; the 1.0 version went up on 2026-12-05. `privacy.html` and `terms.html` are edited here. The Spanish app, Kitaabi Español, has its own site in [`aslater100/kitaabi-espanol-support`](https://github.com/aslater100/kitaabi-espanol-support).
 
 ## What doesn't belong here
 
